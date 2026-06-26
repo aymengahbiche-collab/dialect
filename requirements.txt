@@ -1,0 +1,11 @@
+torch>=2.0.0
+transformers>=4.40.0
+datasets>=2.18.0
+scikit-learn>=1.7.0
+camel-tools>=1.5.0
+pyarabic>=0.6.15
+streamlit>=1.28.0
+tqdm>=4.65.0
+sentencepiece>=0.2.0
+accelerate>=0.30.0
+safetensors>=0.4.3
